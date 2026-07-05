@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0079_000.yaml, hash: 'sha256:6586023085df4f4aaccddce434bbba828afe9835021bccd2af7a39c3893caf61'}
-  - {seq: 1, filename: KR6r0079_001.yaml, hash: 'sha256:b0e2f3f97236851d905aa2fe4d883ca349aa06188052cb318188ff71328916dd'}
+  - {seq: 0, filename: KR6r0079_000.yaml, hash: 'sha256:4ec90e249e937415a568e08084cf71bbe556671f97c5a1085eb2d1e5319b80ed'}
+  - {seq: 1, filename: KR6r0079_001.yaml, hash: 'sha256:d7a24322649dc4d8f5839c689fbf1b35b481c431b755a23ea3019664514bc2a1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0079_000.markers.yaml, hash: 'sha256:c9693d1e428b9b3973807952ca2c4cdf274ebfa9f55b2eb5d29beec87988677c'}
-  - {seq: 1, role: markers, filename: assets/KR6r0079_001.markers.yaml, hash: 'sha256:0a8b66f1bd4b2eac66c5ca707b6a8ed5db0ecba7438cf152649ae5c0722629ad'}
+  - {seq: 0, role: markers, filename: assets/KR6r0079_000.markers.yaml, hash: 'sha256:b14f5599ff2c9986ad1b086adef0e442876aaa82d391096e4a71f536bdd01f05'}
+  - {seq: 1, role: markers, filename: assets/KR6r0079_001.markers.yaml, hash: 'sha256:982bad4b35befecf5e84550b3ca76263c748acca4bc0c514751b24ca89420262'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1297,7 +1297,4 @@ table_of_contents:
   label: No. 1547-C 念佛願文
   type: mulu
   level: 1
-hash: sha256:3742e58def61397f22168f3afc404726f5bda61bd0b72ea6b39d3a11cdcaf3a0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:44b3379727b841ba22bb13c905c90ac26f2dd96933128da6377c37476eaf637e
