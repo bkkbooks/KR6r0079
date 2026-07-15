@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0079/v1
 canonical_location: https://kanripo.org/bkk/KR6r0079/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 諸上善人詠
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0079_000.yaml, hash: 'sha256:4ec90e249e937415a568e08084cf71bbe556671f97c5a1085eb2d1e5319b80ed'}
-  - {seq: 1, filename: KR6r0079_001.yaml, hash: 'sha256:d7a24322649dc4d8f5839c689fbf1b35b481c431b755a23ea3019664514bc2a1'}
+  - {seq: 0, filename: KR6r0079_000.yaml, hash: 'sha256:2f1bf78cc1d823e900a555d856eccc7c6144ca7e020cc73b37e8ff3961af6341'}
+  - {seq: 1, filename: KR6r0079_001.yaml, hash: 'sha256:11cb3c395d17425c5b3ee74ff00607cdae02de533a345780aa87a14195bb9782'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0079_000.markers.yaml, hash: 'sha256:b14f5599ff2c9986ad1b086adef0e442876aaa82d391096e4a71f536bdd01f05'}
-  - {seq: 1, role: markers, filename: assets/KR6r0079_001.markers.yaml, hash: 'sha256:982bad4b35befecf5e84550b3ca76263c748acca4bc0c514751b24ca89420262'}
+  - {seq: 0, role: markers, filename: assets/KR6r0079_000.markers.yaml, hash: 'sha256:933d76fe1bcd19f5e1cb08fcb25ef38fd98dcd1cb8bbe787a84c2849e0cbd1bc'}
+  - {seq: 1, role: markers, filename: assets/KR6r0079_001.markers.yaml, hash: 'sha256:d33480f9991b85e77cd7abe9fef14a55cc56c2ea7db7a56702a674a156537699'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1297,4 +1297,7 @@ table_of_contents:
   label: No. 1547-C 念佛願文
   type: mulu
   level: 1
-hash: sha256:44b3379727b841ba22bb13c905c90ac26f2dd96933128da6377c37476eaf637e
+hash: sha256:feff9dcd8a483bf61181f61a7bfe58ba28a9cab7e5e174e9221d7df9308e627d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
