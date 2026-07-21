@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0079_000-X.yaml, hash: 'sha256:4ec90e249e937415a568e08084cf71bbe556671f97c5a1085eb2d1e5319b80ed'}
+  - {seq: 0, filename: KR6r0079_000-X.yaml, hash: 'sha256:ffa0272a0361f47f1091b5f6e60727c1b031297ca1e92f1d532e6fd54c6b6541'}
   - {seq: 1, filename: KR6r0079_001-X.yaml, hash: 'sha256:d7a24322649dc4d8f5839c689fbf1b35b481c431b755a23ea3019664514bc2a1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0079_000-X.markers.yaml, hash: 'sha256:e1bbced4b5f36c4499ab5d39a59e5e6b28225778f85d9acdb6bf18c85e5df7e6'}
+  - {seq: 0, role: markers, filename: assets/KR6r0079_000-X.markers.yaml, hash: 'sha256:165573b947a1a50234a6e800d7cbc2662a697422244e83e5370fd8f1a219a6d6'}
   - {seq: 1, role: markers, filename: assets/KR6r0079_001-X.markers.yaml, hash: 'sha256:65619fce7ae598ea1187f51fbb46618b7a7a65080d463e4097acfa025cdb4e83'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6r0079_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 諸上善人詠目次
@@ -1295,4 +1295,4 @@ table_of_contents:
   label: No. 1547-C 念佛願文
   type: mulu
   level: 1
-hash: sha256:4c9140da6ebe650884aadfacd37e2917ba617e7dfc63a11f15a2133c29408e49
+hash: sha256:8e18ca2e79966d8f88fb1844d0a0dae26b1b567612a9f1bc6ff6220fec060ade
